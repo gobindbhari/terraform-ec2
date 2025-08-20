@@ -4,11 +4,16 @@ variable "ec2_ami" {
 }
 
 variable "ec2_root_storage" {
-  default = 15
+  default = 10
   type    = number
 }
 
 variable "ec2_type" {
   default = "t2.micro"
   type    = string
+}
+
+variable "env" {
+  default = "prod"
+  type = string
 }
